@@ -145,11 +145,36 @@ function SocialMedia() {
             <div className="flex gap-4 mt-6 flex-wrap justify-center">
 
               {[
-                { name: "Instagram", link: "#", color: "from-pink-500 to-purple-500", dir: [-200, -100] },
-                { name: "YouTube", link: "#", color: "bg-red-600", dir: [200, -100] },
-                { name: "Email", link: "#", color: "bg-blue-500", dir: [-200, 100] },
-                { name: "Telegram", link: "#", color: "bg-sky-500", dir: [200, 100] },
-                { name: "GitHub", link: "#", color: "bg-gray-700", dir: [0, 200] }
+                {
+                  name: "Instagram",
+                  link: "https://instagram.com/abrorcoder",
+                  color: "from-pink-500 to-purple-500",
+                  dir: [-200, -100]
+                },
+                {
+                  name: "YouTube",
+                  link: "https://youtube.com/@abrorbekkarimov1",
+                  color: "bg-red-600",
+                  dir: [200, -100]
+                },
+                {
+                  name: "Email",
+                  link: "mailto:abrorjonk9@gmail.com",
+                  color: "bg-blue-500",
+                  dir: [-200, 100]
+                },
+                {
+                  name: "Telegram",
+                  link: "https://t.me/ka0o9",
+                  color: "bg-sky-500",
+                  dir: [200, 100]
+                },
+                {
+                  name: "GitHub",
+                  link: "https://github.com/Abrorbek-on",
+                  color: "bg-gray-700",
+                  dir: [0, 200]
+                }
               ].map((item, i) => (
                 <motion.a
                   key={i}
